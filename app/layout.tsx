@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-	title: "Pragun Bajracharya — Dev Workspace",
-	description: "Full-Stack Web Developer. An interactive IDE-style portfolio built with Next.js, React and Tailwind.",
+	title: "Pragun Bajracharya — Full-Stack Developer",
+	description: "Pragun Bajracharya is a full-stack developer in Ontario, Canada, working with React, Next.js, TypeScript, Node.js and Laravel, with a background in cyber security.",
 	icons: {
     icon: [
       { url: '/favicon.ico' },

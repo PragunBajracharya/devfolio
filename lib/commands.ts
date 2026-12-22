@@ -14,7 +14,7 @@ export function createCommands(ctx: CommandContext) {
   <span class="t-acc">about</span>       open about.json
   <span class="t-acc">skills</span>      list the tech stack
   <span class="t-acc">experience</span>  career timeline
-  <span class="t-acc">projects</span>    list shipped projects
+  <span class="t-acc">projects</span>    list featured projects
   <span class="t-acc">open</span> &lt;n&gt;    launch project n  (e.g. open 2)
   <span class="t-acc">contact</span>     ways to reach me
   <span class="t-acc">neofetch</span>    system info card
@@ -70,7 +70,7 @@ export function createCommands(ctx: CommandContext) {
 <span class="ascii">      │          │     </span><span class="t-acc">os</span>      Web · Cross-platform
 <span class="ascii">      ╰───────────╯     </span><span class="t-acc">based</span>   ${PROFILE.location}
                        <span class="t-acc">uptime</span>  5+ years coding
-                       <span class="t-acc">stack</span>   React · Node · PHP · Python
+                       <span class="t-acc">stack</span>   React · Next.js · TypeScript · Node · Laravel
                        <span class="t-acc">status</span>  <span class="t-ok">● ${PROFILE.status}</span>
                        <span class="ascii">●</span><span style="color:#f7768e">●</span><span style="color:#e0af68">●</span><span style="color:#9ece6a">●</span><span style="color:#7aa2f7">●</span><span style="color:#c792ea">●</span>`;
     },

@@ -12,9 +12,10 @@ export const PROFILE = {
 	email: "pragunbaj99@gmail.com",
 	linkedin: "https://www.linkedin.com/in/pragun-bajracharya/",
 	github: "https://github.com/PragunBajracharya",
-	blurb: "I build fast, secure, end-to-end web applications — React and Next.js on " +
-		"the front, Node.js / Laravel / PHP on the back, and a Post-Graduate Diploma\n" +
-		"in Cybersecurity making sure nothing falls apart in between.",
+	blurb:
+		"I build full-stack web apps, from real-time multiplayer systems to polished front-ends. " +
+		"I work in React, Next.js and TypeScript on the front and Node.js, Laravel and PHP on the back, " +
+		"with a postgraduate diploma in cyber security behind how I handle auth and user input.",
 };
 
 export const STATS: [string, string][] = [
@@ -118,9 +119,15 @@ explore the files on the left, or drive it from the terminal below.
 - focus the terminal   ->  run \`help\`, \`projects\`, \`neofetch\`
 
 ## What I do
-I build fast, secure, end-to-end web applications — React and Next.js on
-the front, Node.js / Laravel / PHP on the back, and a Post-Graduate Diploma
-in Cybersecurity making sure nothing falls apart in between.
+I build full-stack web apps, from real-time multiplayer systems to
+polished front-ends. React, Next.js and TypeScript on the front;
+Node.js, Laravel and PHP on the back; and a postgraduate diploma in
+cyber security behind how I handle auth and user input.
+
+## Start here
+- Chess Arena   ->  real-time multiplayer chess with matchmaking
+- Form Builder  ->  drag-and-drop forms in vanilla JavaScript
+- P Chat App    ->  live messaging with React and Socket.io
 
 \`\`\`bash
 $ whoami
@@ -138,7 +145,8 @@ pragun — builder of things that load fast and don't break
   "location": "Ontario, Canada",
   "origin": "Kathmandu, Nepal",
   "status": "open to work",
-  "summary": "3+ years shipping web apps across PHP, Laravel, React, and Node. I also hold a PG Diploma in Cybersecurity & Computer Forensics — which means I think about auth, input validation, and attack surfaces while I build, not after.",
+  "summary": "Full-stack developer with 2+ years as a web developer at SmartSites and a PG Diploma in Cyber Security & Computer Forensics. I think about auth, input validation and attack surfaces while I build, not after.",
+  "featured": "Chess Arena: real-time multiplayer chess with TypeScript, Socket.io, PostgreSQL and Redis",
   "interests": [
     "Application security",
     "Developer tooling",
@@ -183,7 +191,7 @@ export const principle = "learn one new tool every project";`,
 export const journey: Role[] = [
   {
     period: "2023 - 2024",
-    title:  "PG Diploma, Cyber Security & Forensics",
+    title:  "PG Diploma, Cyber Security & Computer Forensics",
     org:    "Lambton College, Canada"
   },
   {
@@ -255,14 +263,15 @@ const projects = [
 		render: "contact",
 		code: `# Let's work together
 
-I'm currently open to full-stack developer and application security roles.
+I'm open to full-stack developer and application security roles.
+Based in Ontario, Canada.
 
-| Channel  | Link 															|
-|----------|------------------------------------|
-| Email    | pragunbaj99@gmail.com 							|
-| LinkedIn | linkedin.com/in/pragun-bajracharya |
-| GitHub   | github.com/PragunBajracharya 			|
-| Portfolio| pragunbaj.com							|
+| Channel   | Link                               |
+|-----------|------------------------------------|
+| Email     | pragunbaj99@gmail.com              |
+| LinkedIn  | linkedin.com/in/pragun-bajracharya |
+| GitHub    | github.com/PragunBajracharya       |
+| Portfolio | pragunbaj.com                      |
 
 > Response time: usually within 24 hours.`,
 	},
@@ -274,14 +283,14 @@ I'm currently open to full-stack developer and application security roles.
 		code: `{
   "name": "pragun-bajracharya",
   "version": "2026.12.0",
-  "description": "full-stack developer",
+  "description": "full-stack developer with a security background",
   "author": "Pragun Bajracharya <pragunbaj99@gmail.com>",
   "license": "MIT",
   "scripts": {
     "build": "ship clean, fast, secure apps",
     "deploy": "iterate, learn, repeat"
   },
-  "keywords": ["react","node","security","forensics"]
+  "keywords": ["react", "nextjs", "typescript", "node", "laravel", "security"]
 }`,
 	},
 };
