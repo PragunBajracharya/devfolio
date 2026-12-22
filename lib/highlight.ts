@@ -19,11 +19,14 @@ function hlMd(line: string): string {
   if (/^#{1,6}\s/.test(line)) return `<span class="t-md-h">${e}</span>`;
   if (/^>\s/.test(line)) return `<span class="t-com">${e}</span>`;
   if (/^\\?`{3}/.test(line)) return `<span class="t-punc">${e}</span>`;
-  if (/^\s*[-*]\s/.test(line))
-    e = e.replace(/^(\s*[-*])\s/, '<span class="t-punc">$1</span> ');
-  e = e.replace(/\*\*([^*]+)\*\*/g, '<span class="t-md-b">**$1**</span>');
-  e = e.replace(/`([^`]+)`/g, '<span class="t-str">`$1`</span>');
-  e = e.replace(/(-&gt;|\/\S+|@\w+)/g, '<span class="t-md-link">$1</span>');
+  // One pass, so a rule never matches inside the markup another rule added.
+  e = e.replace(
+    /^(\s*[-*])(?=\s)|(\*\*[^*]+\*\*)|(`[^`]+`)|(-&gt;|\/\S+|@\w+)/g,
+    (m, bullet, bold, code) => {
+      const cls = bullet ? "t-punc" : bold ? "t-md-b" : code ? "t-str" : "t-md-link";
+      return `<span class="${cls}">${m}</span>`;
+    }
+  );
   return e || "&nbsp;";
 }
 
