@@ -115,17 +115,17 @@ explore the files on the left, or drive it from the terminal below.
 ## Quick start
 - open the file tree  ->  read about.json, projects.jsx, ...
 - press  Cmd/Ctrl + K  ->  jump anywhere
-- focus the terminal   ->  run \\\`help\\\`, \\\`projects\\\`, \\\`neofetch\\\`
+- focus the terminal   ->  run \`help\`, \`projects\`, \`neofetch\`
 
 ## What I do
 I build fast, secure, end-to-end web applications — React and Next.js on
 the front, Node.js / Laravel / PHP on the back, and a Post-Graduate Diploma
 in Cybersecurity making sure nothing falls apart in between.
 
-\\\`\\\`\\\`bash
+\`\`\`bash
 $ whoami
 pragun — builder of things that load fast and don't break
-\\\`\\\`\\\``,
+\`\`\``,
 	},
 
 	"about.json": {
