@@ -19,14 +19,14 @@ export const PROFILE = {
 
 export const STATS: [string, string][] = [
 	["5+", "years coding"],
-	["19", "technologies"],
-	["5", "shipped projects"],
+	["26", "technologies"],
+	["4", "featured projects"],
 ];
 
 export const SKILLS: Record<string, string[]> = {
-	frontend: ["React", "Next.js", "JavaScript", "Redux", "jQuery", "HTML5", "CSS3", "Tailwind"],
-	backend:  ["Node.js", "PHP", "Laravel", "Python", "Rest APIs", "Socket.io"],
-	database: ["MySQL", "MongoDB"],
+	frontend: ["React", "Next.js", "TypeScript", "JavaScript", "Redux", "jQuery", "HTML5", "CSS3", "Tailwind"],
+	backend:  ["Node.js", "Express", "PHP", "Laravel", "Python", "REST APIs", "Socket.io"],
+	database: ["PostgreSQL", "MySQL", "MongoDB", "Redis"],
 	devops:   ["AWS", "Docker", "Git", "GitHub"],
 	cms:      ["WordPress", "Shopify"],
 	security: ["OWASP fundamentals", "JWT / OAuth", "Web application security"]
@@ -60,46 +60,32 @@ export type Project = {
 };
 export const PROJECTS: Project[] = [
 	{
-		name: "Devfolio",
-		desc: "An interactive IDE-style portfolio built with Next.js, React and Tailwind.",
-		stack: ["Next.js", "React", "Tailwind"],
-		url: "https://pragunbaj.com/",
-		img: "/images/Devfolio.png",
+		name: "Chess Arena",
+		desc: "Real-time multiplayer chess: rating-based matchmaking, server-validated moves, Elo ratings, game review and a Stockfish opponent.",
+		stack: ["TypeScript", "Next.js", "Express", "Socket.io", "PostgreSQL", "Redis"],
+		url: "https://github.com/PragunBajracharya/chess-arena",
+		img: "/images/Chess-Arena.png",
 	},
 	{
 		name: "Form Builder",
-		desc: "Drag-and-drop form builder, zero frameworks — pure DOM engineering.",
-		stack: ["HTML5", "JavaScript", "TailwindCSS"],
+		desc: "Drag-and-drop form builder in vanilla JS, with undo/redo, live preview and HTML, CSS, JS and JSON export.",
+		stack: ["JavaScript", "HTML5", "CSS3"],
 		url: "https://form-builder.pragunbaj.com/",
 		img: "/images/Form-Builder-Pragun-Bajracharya.png",
 	},
 	{
 		name: "P Chat App",
-		desc: "Real-time messaging with WebSockets, JWT auth and MongoDB.",
-		stack: ["React", "Node.js", "Socket.io", "MongoDB"],
+		desc: "Real-time messaging with live presence, JWT cookie auth and MongoDB.",
+		stack: ["React", "Node.js", "Express", "Socket.io", "MongoDB"],
 		url: "https://github.com/PragunBajracharya/p-chat",
 		img: "/images/P-ChatApp.png",
 	},
 	{
-		name: "Seven-Segment Display",
-		desc: "A clock built to explore bitwise logic & rendering.",
-		stack: ["Next.js", "Canvas", "Bitwise"],
-		url: "https://seven-segment-display.pragunbaj.com/",
-		img: "/images/Seven-Segment-Display-Clock.png",
-	},
-	{
-		name: "Sorting Visualizer",
-		desc: "Watch sorting algorithms animate step by step in real time.",
-		stack: ["Next.js", "Algorithms"],
-		url: "https://pragunbajracharya.github.io/sorting-visualizer/",
-		img: "/images/Basic-Sorting-Algorithm-Visualizer.png",
-	},
-	{
-		name: "Chess Engine",
-		desc: "Full chess rules, legal-move generation and board state.",
-		stack: ["Next.js", "Game Logic"],
-		url: "https://chess.pragunbaj.com/",
-		img: "/images/Chess-Game-Pragun-Bajracharya.png",
+		name: "Devfolio",
+		desc: "This site: an IDE-style portfolio with a working terminal, command palette and a from-scratch syntax highlighter.",
+		stack: ["Next.js", "React", "TypeScript", "Tailwind"],
+		url: "https://pragunbaj.com/",
+		img: "/images/Devfolio.png",
 	},
 ];
 
@@ -173,9 +159,9 @@ pragun — builder of things that load fast and don't break
 		render: "skills",
 		code: `// the toolkit I reach for, grouped by layer
 export const stack = {
-  frontend: ["React", "Next.js", "JavaScript", "Redux", "jQuery", "HTML5", "CSS3", "Tailwind"],
-  backend:  ["Node.js", "PHP", "Laravel", "Python", "Rest APIs", "Socket.io"],
-  database: ["MySQL", "MongoDB"],
+  frontend: ["React", "Next.js", "TypeScript", "JavaScript", "Redux", "jQuery", "HTML5", "CSS3", "Tailwind"],
+  backend:  ["Node.js", "Express", "PHP", "Laravel", "Python", "REST APIs", "Socket.io"],
+  database: ["PostgreSQL", "MySQL", "MongoDB", "Redis"],
   devops:   ["AWS", "Docker", "Git", "GitHub"],
   cms:      ["WordPress", "Shopify"],
   security: ["OWASP fundamentals", "JWT / OAuth", "Web application security"]
@@ -233,38 +219,32 @@ export default function Portfolio() {
 
 const projects = [
   {
-    name: "Devfolio",
-    description: "An interactive IDE-style portfolio built with Next.js, React and Tailwind.",
-    stack: ["Next.js", "React", "Tailwind"],
-    link: "https://pragunbaj.com/"
+    name: "Chess Arena",
+    description: "Real-time multiplayer chess with rating-based matchmaking, five time controls, Elo ratings, game review with PGN export, and a Stockfish opponent running in a Web Worker.",
+    stack: ["TypeScript", "Next.js", "Express", "Socket.io", "PostgreSQL", "Redis", "Drizzle", "Turborepo"],
+    link: "https://github.com/PragunBajracharya/chess-arena",
+    highlight: "Server-authoritative: moves and clocks are validated on the server with the same rules package the browser uses."
+  },
+  {
+    name: "Form Builder",
+    description: "Drag-and-drop builder with 20+ element types, multi-column rows, undo/redo, live preview, and HTML, CSS, JS and JSON export.",
+    stack: ["JavaScript", "HTML5", "CSS3"],
+    link: "https://form-builder.pragunbaj.com/",
+    highlight: "No frameworks and no dependencies, just the DOM."
   },
   {
     name: "P Chat App",
-    description: "Real-time messaging app with JWT auth, rooms, and live presence. Built with React, Node, Express, MongoDB, and Socket.io.",
+    description: "Real-time messaging app with live presence, image uploads, and themes.",
     stack: ["React", "Vite", "Node.js", "Express", "MongoDB", "Socket.io", "Zustand"],
     link: "https://github.com/PragunBajracharya/p-chat",
-    highlight: "Security-conscious: JWT sessions, protected routes, server-side validation."
+    highlight: "JWT sessions in httpOnly cookies, bcrypt-hashed passwords, protected routes."
   },
   {
-    name: "Drag-and-Drop Form Builder",
-    description: "No-framework form builder in vanilla JS. Drag, drop, reorder, and export fields.",
-    stack: ["HTML5", "CSS3", "JavaScript", "Tailwind CSS"],
-    link: "https://form-builder.pragunbaj.com/",
-    highlight: "Zero dependencies — demonstrates raw JS and DOM mastery."
-  },
-  {
-    name: "Sorting Algorithm Visualizer",
-    description: "Animated visualizer for bubble, merge, and quicksort algorithms.",
-    stack: ["Next.js"],
-    link: "https://pragunbajracharya.github.io/sorting-visualizer/",
-    highlight: "Good for interviews — shows CS fundamentals in action."
-  },
-  {
-    name: "Chess Game",
-    description: "Fully playable chess implementation with standard piece movement and turn logic.",
-    stack: ["Next.js"],
-    link: "https://chess.pragunbaj.com/",
-    highlight: "Complex state management and rule enforcement in pure JS logic."
+    name: "Devfolio",
+    description: "This site: an IDE-style portfolio with a working terminal, command palette, and live previews.",
+    stack: ["Next.js", "React", "TypeScript", "Tailwind"],
+    link: "https://pragunbaj.com/",
+    highlight: "The syntax highlighter is written from scratch, with no external library."
   }
 ];`,
 	},
@@ -293,7 +273,7 @@ I'm currently open to full-stack developer and application security roles.
 		render: "about",
 		code: `{
   "name": "pragun-bajracharya",
-  "version": "2025.6.0",
+  "version": "2026.12.0",
   "description": "full-stack developer",
   "author": "Pragun Bajracharya <pragunbaj99@gmail.com>",
   "license": "MIT",
